@@ -1,0 +1,5 @@
+.kotlinc/
+.build/
+.idea/
+*.jar
+*.iml
